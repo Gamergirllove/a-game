@@ -1,0 +1,89 @@
+ELEMENTS OF LOVE — OGA SPRING JAM 2026
+=======================================
+A top-down chemistry RPG love story made with Python & Pygame.
+Theme: Fresh
+
+CONCEPT: You play as ALEX, a new student at Periodic Academy, who falls in
+love with lab partner JAMIE while learning chemistry across 6 chapters.
+
+The following works were used in the creation of this game.
+OGA Rule of 6: At least 6 OpenGameArt.org assets are credited below.
+[ITEMS MARKED [TODO] need OGA URLs filled in before final jam submission]
+
+---------------------------------------------------------------------------
+ASSET 1 — Player & Partner Character Sprites   [CONFIRMED USED]
+Title:   Small 8-Direction Characters
+Author:  AxulArt
+URL:     https://axulart.itch.io/small-8-direction-characters
+         (NOTE: Check if also on OGA — https://opengameart.org — search "AxulArt 8 direction")
+License: CC-BY 4.0
+Modifications: Frames sliced at 32x36 from 128x288 spritesheet.
+               Rows 0-3 used for Alex (player), rows 4-7 for Jamie (companion).
+
+---------------------------------------------------------------------------
+ASSET 2 — Background Music   [CONFIRMED USED]
+Title:   Crackle & Calm
+Author:  [TODO — check the mp3 metadata or source]
+URL:     [TODO — find on opengameart.org and paste URL here]
+License: [TODO — CC0 or CC-BY, check asset page]
+File:    assets/music/gameplay.mp3
+Modifications: None — used as-is for chapter gameplay background music.
+
+---------------------------------------------------------------------------
+ASSET 3 — Overworld & Grass Tilesets   [CONFIRMED USED]
+Title:   [TODO — identify grass-tileset.png and "over world.png" source]
+Author:  [TODO]
+URL:     [TODO — opengameart.org URL]
+License: [TODO]
+Files:   assets/images/tiles/grass_tileset.png (80x112)
+         assets/images/tiles/overworld.png (256x128)
+         assets/images/tiles/various.png (48x48)
+Modifications: Used as tile backgrounds for world maps.
+
+---------------------------------------------------------------------------
+ASSET 4 — UI Healthpack Icon   [CONFIRMED USED]
+Title:   [TODO — identify Healthpack.png source]
+Author:  [TODO]
+URL:     [TODO — opengameart.org URL]
+License: [TODO]
+File:    assets/images/ui/healthpack.png (32x32)
+Modifications: Used as element collection counter icon in HUD.
+
+---------------------------------------------------------------------------
+ASSET 5 — Enemy / Character Sprites (sprites_out/)   [CONFIRMED USED]
+Title:   [TODO — identify warrior_walk, skeleton_walk etc. from OGA]
+Author:  [TODO]
+URL:     [TODO — opengameart.org URL]
+License: [TODO]
+Files:   assets/images/enemies/ (warrior_walk.png, skeleton_walk.png, etc.)
+Modifications: Copied for future enemy animation use.
+
+---------------------------------------------------------------------------
+ASSET 6 — Sound Effects   [TODO — NEEDS OGA SOUNDS]
+Title:   [TODO — find collect/hurt/win sounds on OGA]
+Author:  [TODO]
+URL:     [TODO — opengameart.org URL]
+License: CC0 preferred
+Files:   assets/sounds/collect.ogg, hurt.ogg, win.ogg (TO BE ADDED)
+Modifications: N/A
+
+---------------------------------------------------------------------------
+GAME ENGINE & CODE
+Language: Python 3
+Library:  pygame >= 2.1.0 (LGPL License)
+Code:     Original, written for this jam entry.
+
+---------------------------------------------------------------------------
+CHEMISTRY CURRICULUM
+All chemistry quiz questions are based on standard high-school curriculum
+content (states of matter, atomic theory, periodic table, chemical bonding,
+reaction types, acids/bases). Educational content is in the public domain.
+
+---------------------------------------------------------------------------
+NOTE: This game was made for the OpenGameArt.org Spring Jam 2026.
+Theme: "Fresh"
+
+"A fresh start at a new academy.
+ A fresh compound forming between two hearts.
+ H + H + O → H2O
+ You + Me → Something New"
